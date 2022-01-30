@@ -1,6 +1,11 @@
 # Welcome to Joey Hinckley's oss-repo wiki!
 #### Project Ideas <br />
-I want to take this opportunity to learn a new coding language. Since I started and primarily code on Mac my IDE of choice has always been XCode. Taking these two I would like to code my project in Swift, which is the primary coding language used for IOS apps. XCode has all the tools I need to make a full-fledged app and it has been something I have been wanting to look into for a long time
+I want to take this opportunity to learn a new coding language. Since I started and primarily code on Mac my IDE of choice has always been XCode. Taking these two I would like to code my project in Swift, which is the primary coding language used for IOS apps. XCode has all the tools I need to make a full-fledged app and it has been something I have been wanting to look into for a long time. <br />
+Here are some prior projects that are 100 % Swift: <br />
+https://github.com/ishuttletracker/ishuttletracker <br />
+https://github.com/axptwig/swift-algorithm-club <br />
+
+AS we can see coding in Swift is not an original idea for this class. <br />
 
 The problem area that your software is researching or a technology or technologies that you might want to explore.
 
