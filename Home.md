@@ -1,4 +1,7 @@
-Welcome to Joey Hinckley's oss-repo wiki!
+# Welcome to Joey Hinckley's oss-repo wiki!
+
+##Project Ideas
+I want to take this opportunity to learn a new coding language. Since I started and primarily code on Mac my IDE of choice has always been XCode. Taking thesThere is so much XCode has to offer that I do not know about that I hope. Swift down for the longest time as something  
 
 The problem area that your software is researching or a technology or technologies that you might want to explore.
 
