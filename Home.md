@@ -1,7 +1,6 @@
 # Welcome to Joey Hinckley's oss-repo wiki!
-
-## Project Ideas <br />
-I want to take this opportunity to learn a new coding language. Since I started and primarily code on Mac my IDE of choice has always been XCode. Taking thesThere is so much XCode has to offer that I do not know about that I hope. Swift down for the longest time as something  
+#### Project Ideas <br />
+I want to take this opportunity to learn a new coding language. Since I started and primarily code on Mac my IDE of choice has always been XCode. Taking these two I would like to code my project in Swift, which is the primary coding language used for IOS apps. XCode has all the tools I need to make a full-fledged app and it has been something I have been wanting to look into for a long time
 
 The problem area that your software is researching or a technology or technologies that you might want to explore.
 
